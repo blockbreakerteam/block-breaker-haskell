@@ -1,0 +1,14 @@
+cabal-version: 2.4
+name:          block-breaker
+version:       1.0.0
+synopsis:      Block Breaker game engine library
+description:   A lightweight Haskell library for block breaker game mechanics. Play at https://block-breaker-game.com
+homepage:      https://block-breaker-game.com
+license:       MIT
+author:        Block Breaker Team
+maintainer:    contact@block-breaker-game.com
+library
+  exposed-modules: BlockBreaker
+  hs-source-dirs:  src
+  build-depends:   base >= 4.7 && < 5
+  default-language: Haskell2010
